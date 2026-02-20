@@ -1,0 +1,47 @@
+DevGPT Exception Handling Analysis Summary (Context7 Enhanced)
+============================================================
+
+Total conversations: 1234
+Developer turns: 731
+Exception-related conversations: 349
+Developer prompts in exception convs: 210
+Unique developers: 35
+
+Detected Languages:
+  js: 99
+  unknown: 60
+  http: 27
+  python: 20
+  nodejs: 4
+
+Prompt Patterns:
+  OTHER: 103
+  CODE_ERROR: 81
+  FIX_THIS: 19
+  DEBUG: 5
+  DESIGN: 1
+  HOW_TO: 1
+
+Top Language Patterns (Context7 sourced):
+  js:js_error_types: 178
+  http:http_status_errors: 56
+  python:python_builtin_exceptions: 47
+  js:js_try_catch: 46
+  java:java_try_catch: 46
+  js:js_async_errors: 27
+  js:js_promise_errors: 20
+  nodejs:nodejs_error_codes: 18
+  python:python_try_except: 11
+  js:js_throw: 8
+  nodejs:nodejs_process_errors: 5
+  nodejs:nodejs_error_first_callback: 5
+  java:java_exceptions: 4
+  python:python_traceback: 3
+  http:network_errors: 3
+
+Discussion Patterns:
+  debugging_guidance: 112
+  asking_about_error: 65
+  explaining_error_cause: 34
+  asking_how_to_handle: 19
+  teaching_exception_handling: 9

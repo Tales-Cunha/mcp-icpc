@@ -1,0 +1,33 @@
+{
+  "language_patterns": {
+    "js:js_error_types": 178,
+    "http:http_status_errors": 56,
+    "python:python_builtin_exceptions": 47,
+    "js:js_try_catch": 46,
+    "java:java_try_catch": 46,
+    "js:js_async_errors": 27,
+    "js:js_promise_errors": 20,
+    "nodejs:nodejs_error_codes": 18,
+    "python:python_try_except": 11,
+    "js:js_throw": 8,
+    "nodejs:nodejs_process_errors": 5,
+    "nodejs:nodejs_error_first_callback": 5,
+    "java:java_exceptions": 4,
+    "python:python_traceback": 3,
+    "http:network_errors": 3,
+    "python:python_raise": 2
+  },
+  "discussion_patterns": {
+    "debugging_guidance": 112,
+    "asking_about_error": 65,
+    "explaining_error_cause": 34,
+    "asking_how_to_handle": 19,
+    "teaching_exception_handling": 9
+  },
+  "sources": {
+    "python": "CPython docs - https://github.com/python/cpython/blob/main/Doc/tutorial/errors.rst",
+    "javascript": "JavaScript.info - https://javascript.info error handling",
+    "java": "GeeksforGeeks Java - https://www.geeksforgeeks.org/java exception docs",
+    "nodejs": "Node.js API - https://nodejs.org/api/errors"
+  }
+}
